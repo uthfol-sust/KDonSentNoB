@@ -1,0 +1,136 @@
+{
+  "row_counts": [
+    {
+      "split": "val",
+      "step": "raw",
+      "rows": 1567,
+      "removed": 0
+    },
+    {
+      "split": "val",
+      "step": "empty text",
+      "rows": 1567,
+      "removed": 0
+    },
+    {
+      "split": "val",
+      "step": "overlaps held-out split",
+      "rows": 1513,
+      "removed": 54
+    },
+    {
+      "split": "val",
+      "step": "conflicting labels",
+      "rows": 1513,
+      "removed": 0
+    },
+    {
+      "split": "val",
+      "step": "duplicate text",
+      "rows": 1503,
+      "removed": 10
+    },
+    {
+      "split": "train",
+      "step": "raw",
+      "rows": 12575,
+      "removed": 0
+    },
+    {
+      "split": "train",
+      "step": "empty text",
+      "rows": 12575,
+      "removed": 0
+    },
+    {
+      "split": "train",
+      "step": "overlaps held-out split",
+      "rows": 11846,
+      "removed": 729
+    },
+    {
+      "split": "train",
+      "step": "conflicting labels",
+      "rows": 11607,
+      "removed": 239
+    },
+    {
+      "split": "train",
+      "step": "duplicate text",
+      "rows": 10415,
+      "removed": 1192
+    }
+  ],
+  "temperature_sweep_val_f1": {
+    "1": 0.6502185863621394,
+    "2": 0.6420797469055178,
+    "4": 0.6415671444282144,
+    "8": 0.6376993554504798
+  },
+  "best_T": 1,
+  "teacher": {
+    "test_macro_f1": 0.6659431077669079,
+    "val_macro_f1": 0.6834343246268318
+  },
+  "students": {
+    "S1": {
+      "per_seed": {
+        "42": 0.6295192332895598,
+        "123": 0.6346115113082132,
+        "2026": 0.622987122064344
+      },
+      "mean": 0.6290392888873724,
+      "std": 0.005827037523059113
+    },
+    "S2": {
+      "per_seed": {
+        "42": 0.6409808925059233,
+        "123": 0.635494684062309,
+        "2026": 0.6263848709320744
+      },
+      "mean": 0.6342868158334355,
+      "std": 0.007372595926117669
+    },
+    "S3": {
+      "per_seed": {
+        "42": 0.6403480242077552,
+        "123": 0.6324546819468091,
+        "2026": 0.6277987287504415
+      },
+      "mean": 0.6335338116350019,
+      "std": 0.006343862765042494
+    },
+    "S4": {
+      "per_seed": {
+        "42": 0.643759680155059,
+        "123": 0.6398361292349067,
+        "2026": 0.6296314398195665
+      },
+      "mean": 0.6377424164031774,
+      "std": 0.00729311447947107
+    }
+  },
+  "teacher_confidence": {
+    "train": 0.8750438094139099,
+    "val": 0.8441656827926636,
+    "train_accuracy": 0.8915026404224676,
+    "val_accuracy": 0.7265469061876247,
+    "calibration_T": 1.5000000000000009,
+    "train_calibrated": 0.7795743942260742,
+    "val_calibrated": 0.7505353689193726
+  },
+  "benchmark": {
+    "teacher": {
+      "parameters": 110619651,
+      "cpu_latency_ms_median": 62.12394549970668,
+      "batch_size": 1,
+      "threads": 2
+    },
+    "student": {
+      "parameters": 13738755,
+      "cpu_latency_ms_median": 13.893491000089853,
+      "batch_size": 1,
+      "threads": 2
+    }
+  }
+}
